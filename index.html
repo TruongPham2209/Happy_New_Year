@@ -1114,23 +1114,84 @@
 
       /* Responsive */
       @media (max-width: 768px) {
+        body {
+          font-size: 15px;
+        }
+
+        .header {
+          padding: 40px 16px 30px;
+        }
+
         .header h1 {
           font-size: 2.5em;
         }
         .header p {
           font-size: 1.2em;
         }
-        .current-image {
-          max-height: 300px;
+
+        .film-container {
+          margin: 20px auto;
+          padding: 0 10px;
         }
+
+        .film-strip {
+          padding: 24px 12px;
+          border-width: 6px;
+          border-radius: 16px;
+        }
+
+        .image-viewer {
+          padding: 14px;
+          min-height: 260px;
+        }
+
+        .current-image {
+          max-height: 220px;
+        }
+
+        .image-counter {
+          top: 8px;
+          right: 8px;
+          font-size: 0.8em;
+        }
+
         button {
           padding: 12px 20px;
           font-size: 1em;
         }
-        .wish-overlay {
-          font-size: 1.3em;
-          padding: 20px 25px;
+
+        .controls {
+          gap: 14px;
         }
+
+        .progress-container {
+          margin: 22px 0;
+        }
+
+        .wish-overlay {
+          font-size: 1.2em;
+          padding: 16px 20px;
+          max-width: 90%;
+        }
+
+        .message {
+          padding: 20px;
+          font-size: 1.1em;
+        }
+
+        .wishes {
+          font-size: 1.05em;
+          padding: 0 10px;
+        }
+
+        .footer {
+          padding: 40px 16px 30px;
+        }
+
+        .year {
+          font-size: 2.3em;
+        }
+
         .balloon {
           font-size: 2em;
         }
@@ -1138,6 +1199,58 @@
           font-size: 1.5em;
         }
         .golden-flower {
+          font-size: 2em;
+        }
+      }
+
+      @media (max-width: 480px) {
+        body {
+          font-size: 14px;
+        }
+
+        .header {
+          padding-top: 32px;
+        }
+
+        .header h1 {
+          font-size: 2.1em;
+        }
+
+        .header p {
+          font-size: 1.05em;
+        }
+
+        .film-container {
+          margin-top: 16px;
+        }
+
+        .film-strip {
+          padding: 20px 10px;
+        }
+
+        .image-viewer {
+          min-height: 220px;
+        }
+
+        .current-image {
+          max-height: 190px;
+        }
+
+        .controls {
+          gap: 10px;
+        }
+
+        .controls button {
+          flex: 1 1 calc(50% - 10px);
+          padding: 10px 12px;
+          font-size: 0.95em;
+        }
+
+        .wishes {
+          font-size: 0.98em;
+        }
+
+        .year {
           font-size: 2em;
         }
       }
